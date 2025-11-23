@@ -1,0 +1,61 @@
+* PROBLEM STATEMENT : 
+
+maintaining attendance anually in register books consumes time , increases paperwork , and increases chances of errors or data loss .
+teachers and administrators require an easier and automated system record , update , and 
+search attendance quickly . Hence , this project aim to build a lightweight computerized 
+attendance tracking system . 
+
+* SCOPE OF THE PROJECT :
+The attendnce tracker system is designed to simplify and automate attendance management 
+in educational institutions and training centres . The project focuses on providing a user-friendly 
+graphical interface that enables users to add students , mark attendance , view existing records , and search specific student details efficiently . 
+the system currently supports basic attendance management for small to medium - sized 
+groups where data is stored in a CSV file . It is suitable fir classroom usage , coaching 
+centres , workshops , and small organizations . the scope of the project includes
+ Future Scope
+. The project can be enhanced in the future with:
+. Database integration (MySQL / SQLite)
+. Mobile or web-based version
+. Attendance percentage reports and charts
+. Export to Excel or PDF
+. Biometric or QR-code based attendance
+. Login system for admin and faculty
+
+* TARGET USER
+
+The Attendance Tracker System is designed for educational and training environments where attendance needs to be recorded efficiently. The primary target users include:
+1. School and College Teachers
+To maintain daily student attendance records digitally, reducing manual paperwork and errors.
+
+2. Coaching and Training Center Instructors
+To track attendance of batches or training sessions efficiently and maintain reports for performance evaluation.
+
+3. Academic Administrators
+To manage and monitor attendance records for academic record-keeping and compliance requirements.
+
+4. Students
+To view their attendance status and ensure transparency in academic participation.
+
+* HIGH LEVEL FEATURES 
+The Attendance Tracker System provides essential features to efficiently manage attendance records in an educational environment. The major features of the system include:
+
+    1. Add Student Details
+Allows users to enter and store new student information such as Roll Number and Name into the system.
+
+    2. Mark Attendance
+Enables marking of daily attendance for each student with status options like Present (P) or Absent (A) along with the current date.
+
+    3. View Attendance Records
+Displays all stored records in a tabular format, allowing users to monitor attendance details easily.
+
+    4. Search Student Attendance
+Provides the ability to search attendance of a student using their Roll Number, improving quick access to specific records.
+
+    5. Data Storage in CSV Format
+Uses a CSV file to store all attendance records, ensuring data persistence even after the application is closed.
+
+    6. Graphical User Interface
+Built using Tkinter GUI, making the system user-friendly, visually simple, and easy to operate without technical expertise.
+
+    7. Input Validation and Error Handling
+Shows warning messages for invalid or empty entries and prevents incorrect operations.
